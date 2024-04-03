@@ -1,6 +1,10 @@
 # Welcome to the system-administration wiki!
 
+This is an area where you can quickly get to information about each of the projects and lectures.
+
 ## General Lectures
+
+The following lectures will be given in class, but are also linked here for quick access when needed.
 
 * Syllabus and project overviews
 * Using vsphere and creating a VM / Getting vpn access
@@ -8,6 +12,8 @@
 * Putting the Final Documentation Together
 
 ## Projects
+
+Each project below contains project information, the project explanation video, and hints to solve configuration issues that crop up in class.
 
 * P1 Linux Server
 * P2 Windows Server
