@@ -2,6 +2,10 @@
 * [Project Specification](https://github.com/diesburg/system-administration/blob/9e2cd09288290b85bfccde50502546d9e5862c10/P1_Getting_Started_With_Linux.pdf)
 * [Project Introduction Video](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=86999dff-6e45-4593-8c2c-b122013941f7)
 
-## Configuration Hints:
+## Hints for Internal Caching DNS Server:
+* Hint 1
+* Hint 2
+
+## Hints for External Authoritative DNS Server:
 * Hint 1
 * Hint 2
