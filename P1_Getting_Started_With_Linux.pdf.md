@@ -1,1 +1,0 @@
-[P1_Getting_Started_With_Linux.pdf](P1_Getting_Started_With_Linux.pdf)
