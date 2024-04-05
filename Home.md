@@ -15,7 +15,7 @@ The following lectures will be given in class, but are also linked here for quic
 
 Each project below contains project information, the project explanation video, and hints to solve configuration issues that crop up in class.
 
-* [P1 Linux Server](P1 Linux Server)
+* [P1 Linux Server]()
 * P2 Windows Server
 * P3 Networking Setup and Charts
 * P3 Installing and Configuring pfsense
