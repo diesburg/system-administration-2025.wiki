@@ -20,7 +20,7 @@ Each project below contains project information, the project explanation video, 
 * [P3 Network Chart](P3-Networking-Chart)
 * [P3 Network Setup](P3-Network-Setup)
 * [P4(A) Internal DNS Server]([P4-(A)-Internal-Caching-DNS-Server)
-* P4(B) External DNS Server
+* [P4(B) External DNS Server](P4-(B)-External-DNS-Server)
 * P5 Static HTTPS Webserver
 * P6(A and B) Active Directory Domain Controller
 * P7 Centralized Logging using free syslog-ng
