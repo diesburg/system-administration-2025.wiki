@@ -18,3 +18,8 @@
 * <img width="483" alt="test-machine" src="https://github.com/diesburg/system-administration/assets/41272823/bcde1582-a41d-4d22-9c60-c47a870832ea">
 
 * Create a new virtual machine (e.g. Win 11 desktop).  Give it a WAN IP address.  The next issue will be how to forward requests from the WAN into your private DMZ subnet.  The proper way to do this is to enable Network Address Translation (NAT) to port-forward all external requests to pfsense's external interface on port 53 (the DNS port) to your DNS server.  [Video](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=af8ac5bd-7545-41bf-8017-b12d0139da45)
+* You will need to make a NAT rule in pfsense.  To do this, go to Firewall->NAT. (not Rules)
+* There are two important configurations you need to make to make sure a machine from your WAN (private subnet) can port-forward to a DNS server in your DMZ (private subnet):
+1. Go into your pfSense browser menu.  Interfaces -> WAN.  Scroll to the second-to-last checkbox and uncheck "Block private networks".  Save.
+
+2. Go into your pfSense browser menu.  System -> Advanced -> "Firewall & NAT" tab.  In the Network Address Translation box, look for "NAT Reflection Mode for Port Fowards".  Select Pure Nat.  Also check the box for "Enable NAT Reflection for 1:1 NAT".
