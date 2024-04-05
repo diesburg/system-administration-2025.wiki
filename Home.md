@@ -16,11 +16,9 @@ The following lectures will be given in class, but are also linked here for quic
 Each project below contains project information, the project explanation video, and hints to solve configuration issues that crop up in class.
 
 * [P1 Linux Server](P1-Linux-Server)
-* [P2 Windows Server](https://github.com/diesburg/system-administration/wiki/P2-Windows-Server)
-* P3 (A) Networking Setup and Charts
-* [P3 (B) Network Setup](https://github.com/diesburg/system-administration/wiki/P3-Network-Setup)
-* P3 (B) Installing and Configuring pfsense
-* P3 (B) P3 Installing Windows 10 or 11
+* [P2 Windows Server](P2-Windows-Server)
+* [P3 Network Chart](P3-Networking-Chart)
+* [P3 Network Setup](P3-Network-Setup)
 * P4(A) Internal DNS Server
 * P4(B) External DNS Server
 * P5 Static HTTPS Webserver
