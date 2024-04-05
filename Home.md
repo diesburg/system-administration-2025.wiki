@@ -15,16 +15,16 @@ The following lectures will be given in class, but are also linked here for quic
 
 Each project below contains project information, the project explanation video, and hints to solve configuration issues that crop up in class.
 
-* [Project 1 Linux Server](P1-Linux-Server)
-* Project 2 Windows Server
-* Project 3 (A) Networking Setup and Charts
-* Project 3 (B) Installing and Configuring pfsense
-* Project 3 (B) P3 Installing Windows 10 or 11
-* Project 4(A) Internal DNS Server
-* Project 4(B) External DNS Server
-* Project 5 Static HTTPS Webserver
-* Project 6(A and B) Active Directory Domain Controller
-* Project 7 Centralized Logging using free syslog-ng
-* Project 8 Configure a VPN for Remote Workers
+* [P1 Linux Server](P1-Linux-Server)
+* P2 Windows Server
+* P3 (A) Networking Setup and Charts
+* P3 (B) Installing and Configuring pfsense
+* P3 (B) P3 Installing Windows 10 or 11
+* P4(A) Internal DNS Server
+* P4(B) External DNS Server
+* P5 Static HTTPS Webserver
+* P6(A and B) Active Directory Domain Controller
+* P7 Centralized Logging using free syslog-ng
+* P8 Configure a VPN for Remote Workers
 
  
