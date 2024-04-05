@@ -16,4 +16,5 @@
 ## Hints for Port Forwarding your External DNS Server to your WAN:
 
 <img width="483" alt="test-machine" src="https://github.com/diesburg/system-administration/assets/41272823/bcde1582-a41d-4d22-9c60-c47a870832ea">
+
 * Create a new virtual machine (e.g. Win 11 desktop).  Give it a WAN IP address.  The next issue will be how to forward requests from the WAN into your private DMZ subnet.  The proper way to do this is to enable Network Address Translation (NAT) to port-forward all external requests to pfsense's external interface on port 53 (the DNS port) to your DNS server.  [Video](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=af8ac5bd-7545-41bf-8017-b12d0139da45)
