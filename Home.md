@@ -7,8 +7,8 @@ This is an area where you can quickly get to information about each of the proje
 The following lectures will be given in class, but are also linked here for quick access when needed.
 
 * [Syllabus and project overviews](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=5af6424f-258c-4c15-96aa-b0fa013943da)
-* Using vsphere and creating a VM / Getting vpn access
-* IPv4 Review Lecture
+* [Using vsphere and creating a VM / Getting vpn access](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=f7b943f4-c840-4a8c-b2a3-b0fc01396f4e)
+* [IPv4 Review Lecture](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=d3e817d9-5437-47d7-8751-b10101395b3a)
 * Putting the Final Documentation Together
 
 ## Projects
