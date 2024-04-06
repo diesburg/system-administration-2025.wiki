@@ -1,6 +1,7 @@
 ## Project Links:
 * Project Specification
-* Project Introduction Video
+* Video: Installing and Configuring pfsense
+* Video: Installing Windows 10 or 11
 
 ## Configuration Hints:
 * Hint 1
