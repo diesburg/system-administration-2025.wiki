@@ -3,5 +3,5 @@
 * Project Introduction Video
 
 ## Configuration Hints:
-* Hint 1
-* Hint 2
+* This project requires port-forwarding from the WAN to the webserver on the DMZ
+* For those of you that finished the external DNS server, you will also need to provide A records for the WAN interface of pfsense.  For example, on your WAN machine, perform nslookup <your-domain.com>.  Does it just give back a 192.168.x.x address?  You need to create an additional A record for <your-domain.com> that points to the 10.161.x.x WAN interface.
