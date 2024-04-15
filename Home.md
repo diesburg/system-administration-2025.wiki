@@ -19,7 +19,7 @@ Each project below contains project information, the project explanation video, 
 * [P2 Windows Server](P2-Windows-Server)
 * [P3 Network Chart](P3-Networking-Chart)
 * [P3 Network Setup](P3-Network-Setup)
-* [P4(A) and (B) DNS Servers](P4 DNS Servers)
+* [P4(A) and (B) DNS Servers](P4-DNS-Servers)
 * [P5 Static HTTPS Webserver](P5-Static-HTTPS-Webserver)
 * [P6(A and B) Active Directory Domain Controller](P6-Active-Directory-Domain-Controller)
 * [P7 Centralized Logging](P7-Centralized-Logging)
