@@ -3,5 +3,5 @@
 * Project Introduction Video
 
 ## Configuration Hints:
-* Hint 1
-* Hint 2
+* Take a snapshot in vSphere of your Windows 2022 server before you begin.
+* Make sure both of your workstations have different names.
