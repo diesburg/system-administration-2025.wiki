@@ -4,4 +4,4 @@
 
 ## Configuration Hints:
 * Take a snapshot in vSphere of your Windows 2022 server before you begin.
-* Make sure both of your workstations have different names.
+* Make sure both of your LAN workstations have different names.
