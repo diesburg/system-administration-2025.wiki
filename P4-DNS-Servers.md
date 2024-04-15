@@ -3,12 +3,17 @@
 * [Project Introduction Video](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=86999dff-6e45-4593-8c2c-b122013941f7)
 
 ## Hints for Internal Caching DNS Server (using pfsense):
-* Hint 1
-* Hint 2
+* If you are using pfSense, use the "DNS Resolver".
+* You must "forward" DNS requests that you do not know (are not yet cached).
+* Turn off DNSSEC
+* Make sure you are forwarding to UNI's servers of 10.16.120.10 and 10.16.120.11
 
 ## Hints for External DNS Server (General):
-* Hint 1
-* Hint 2
+* If you are using bind9, make sure your trusted zones include LAN/DMZ/and WAN subnets
+* You must forward DNS requests that you do not know
+* You must have at least one A record and one reverse ptr for your domain
+* Pick a domain that does not exist (e.g. nslookup fails on the regular internet)
+* I'll want to test the DNS server from the LAN, DMZ, and WAN.  This means you need a test machine on the WAN and should port-forward (see section below)
 
 ## Hints for External DNS Server (Windows):
 * Creating A records and PTRs for your domains and the need to add pfsense as a forwarder - [Video](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=a40447f1-6f07-4ccb-9e6c-b1410126c51b)
