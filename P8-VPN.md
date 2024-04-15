@@ -3,4 +3,5 @@
 * Project Introduction Video
 
 ## Configuration Hints:
+* I highly recommend using pfSense as your VPN server.  It makes the most sense because it is the "edge" device.
 * You'll probably want to use a split-tunnel configuration on your host computer.  This means that it uses the VPN for all VPN and DMZ subnet requests, but uses your original IP address/DNS server for any other requests (including regular Internet requests).
