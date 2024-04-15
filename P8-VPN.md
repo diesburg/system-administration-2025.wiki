@@ -1,5 +1,5 @@
 ## Project Links:
-* Project Specification
+* [Project Specification](https://github.com/diesburg/system-administration/blob/9e2cd09288290b85bfccde50502546d9e5862c10/P8_Configure_a_VPN.pdf)
 * Project Introduction Video
 
 ## Configuration Hints:
