@@ -3,6 +3,7 @@
 * [Project Introduction Video](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=cfb8784f-4017-4f69-82a3-b137012926ea)
 
 ## Configuration Hints:
+* If you used Linux/bind9 as your DNS server, you need to change your DNS Workstation settings to now point to the Windows domain controller first.
 * Take a snapshot in vSphere of your Windows 2022 server before you begin.
 * Make sure both of your LAN workstations have different names.
 * After adding your LAN workstations to your domain, it's a great idea to remove the local users accounts (only leaving Administrator).
