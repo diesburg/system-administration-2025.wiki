@@ -5,3 +5,9 @@
 ## Configuration Hints:
 * Take a snapshot in vSphere of your Windows 2022 server before you begin.
 * Make sure both of your LAN workstations have different names.
+* After adding your LAN workstations to your domain, it's a great idea to remove the local users accounts (only leaving Administrator).
+
+## How to Test:
+* (For 1 point) Can you show me via the login screens on your LAN workstations that they are connected to the active directory domain and that you can log in with a domain user/password?
+* (For 1 point) Can you log into LAN workstation #1 with user A and create a file.  Log out.  Can you log into LAN workstation #2 with user A and see the new file?  Can user B log into LAN workstation #1 and see user A's file (they shouldn't)?
+
