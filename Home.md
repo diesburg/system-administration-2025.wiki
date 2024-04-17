@@ -22,7 +22,7 @@ Each project below contains project information, the project explanation video, 
 * [P4(A) and (B) DNS Servers](P4-DNS-Servers)
 * [P5 Static HTTPS Webserver](P5-Static-HTTPS-Webserver)
 * [P6(A and B) Active Directory Domain Controller](P6-Active-Directory-Domain-Controller)
-* [P7 Centralized Logging](P7-Centralized-Logging)
+* [P7 Create a New Project](P7-Create-New-Project)
 * [P8 VPN](P8-VPN)
 
  
