@@ -7,6 +7,7 @@
 * Take a snapshot in vSphere of your Windows 2022 server before you begin.
 * Make sure both of your LAN workstations have different names.
 * After adding your LAN workstations to your domain, it's a great idea to remove the local users accounts (only leaving Administrator).
+* Active directory actually connects computers to a domain using DNS.  When Windows server asks you to create a domain name, make sure it is different than the ones you've used before.  Something like ad.net or ad.loc is fine.
 
 ## How to Test:
 * (For 1 point) Can you show me via the login screens on your LAN workstations that they are connected to the active directory domain and that you can log in with a domain user/password?
