@@ -3,6 +3,7 @@
 * [Project Introduction Video](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=cfb8784f-4017-4f69-82a3-b137012926ea)
 
 ## Configuration Hints:
+* Here is a nice guide on how to add your Workstations to the domain once you've promoted Windows 2022 to an AD server: https://woshub.com/add-computer-to-active-directory-domain/
 * If you used Linux/bind9 as your DNS server, you need to change your DNS Workstation settings to now point to the Windows domain controller first.
 * Take a snapshot in vSphere of your Windows 2022 server before you begin.
 * Make sure both of your LAN workstations have different names.
