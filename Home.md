@@ -17,7 +17,7 @@ Each project below contains project information, the project explanation video, 
 
 * [P1 Linux Server](P1-Linux-Server)
 * [P2 Windows Server](P2-Windows-Server)
-* [P3 Network Setup](P3-Network-Setup)
+* [P3 Network Setup](P3-Network-Chart-and-Setup)
 * [P4(A) and (B) DNS Servers](P4-DNS-Servers)
 * [P5 Static HTTPS Webserver](P5-Static-HTTPS-Webserver)
 * [P6(A and B) Active Directory Domain Controller](P6-Active-Directory-Domain-Controller)
