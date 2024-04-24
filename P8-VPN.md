@@ -7,3 +7,4 @@
 * I recommend going with Wireguard unless you want experience with another solution.
 * You'll want to go to System -> Package Manager and list the available packages.  If you get an error, make sure pfsense has a good DNS server for itself under System -> General Setup.  (I add UNI's DNS servers: 10.120.16.10 and 10.120.16.11)  You may also need to reboot pfsense, even if you already have these DNS servers entered.
 * You'll probably want to use a split-tunnel configuration on your host computer.  This means that it uses the VPN for all VPN and DMZ subnet requests, but uses your original IP address/DNS server for any other requests (including regular Internet requests).
+* **Make sure to delete your pre-shared key if you don't use it.**
