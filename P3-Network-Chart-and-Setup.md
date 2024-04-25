@@ -4,6 +4,9 @@
 * [Creating pfSense Virtual Machine Video](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=4624b824-d227-4d58-9037-b10f01392cd5)
 * [Using pfSense Web Interface, Making a Windows 11 Virtual Machine Pt 1](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=285860d9-90d1-4732-94b2-b111013a68bb)
 
-## Configuration Hints:
-* Hint 1
-* Hint 2
+## Network Diagram Hints:
+I expect to see the following things labeled on your network diagram
+* WAN gateway IP address
+* pfSense WAN interface IP address
+* pfSense LAN interface IP address
+* pfSense DMZ interface IP address
