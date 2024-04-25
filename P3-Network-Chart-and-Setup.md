@@ -1,6 +1,7 @@
 ## Project Links:
 * [Project Specification](https://github.com/diesburg/system-administration/blob/9e2cd09288290b85bfccde50502546d9e5862c10/P3_Setting_up_a_Network.pdf)
 * [Project Introduction Video #1](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=3fa9dd69-1a7e-4ee3-a55f-b10d013975c0)
+* [Creating pfSense Virtual Machine Video](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=4624b824-d227-4d58-9037-b10f01392cd5)
 
 ## Configuration Hints:
 * Hint 1
