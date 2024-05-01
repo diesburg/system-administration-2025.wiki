@@ -28,4 +28,20 @@ For this class, we want to create a local user account instead of a Microsoft ac
 * The machine will auto-restart, and when you reach the Network page there will be an option for no internet.  You can then create a local account with a username/password.
 * After Windows 11 finishes setting up, be sure to go back into vSphere settings to reconnect the Internet.
 
+## Pinging Windows Machines
+* By default on Windows servers and Windows 11, incoming pings are disabled by default.  You'll have to enable pings in the Windows Firewall (installed on the individual Windows machines, not pfSense).  When looking for ping settings, you might be surprised to find they are in the "printers" area!
+
+## Testing your Network Setup
+You'll need to both set up and create documentation showing steps to do the following:
+* Have two Windows 11 machines set up in the LAN with LAN IP addresses
+* Have both the Windows and Ubuntu servers set up in the DMZ with DMZ IP addresses
+
+The next step is firewall rules.  By default, if a rule does not exist, then traffic is blocked.  By default, no traffic is allowed from the WAN to either your LAN or DMZ, which is ok for the moment since your servers are not really set up to provide any services yet.  However, you'll want to configure the firewall to:
+* Allow network traffic from the LAN to the DMZ (verify by pinging both Windows and Ubuntu servers from Windows 11)
+* Allow network traffic from the LAN to the Internet (verify by pining Google from Windows 11)
+* Block network traffic from the DMZ to the LAN (verify by pinging a Windows 11 machine from a server)
+* Allow network traffic from the DMZ to the Internet (verify by pinging Google from both the Ubuntu and Windows servers)
+
+
+
 
