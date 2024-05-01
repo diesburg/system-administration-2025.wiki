@@ -4,6 +4,7 @@
 * [Creating pfSense Virtual Machine Video](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=4624b824-d227-4d58-9037-b10f01392cd5)
 * [Using pfSense Web Interface, Making a Windows 11 Virtual Machine Pt 1](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=285860d9-90d1-4732-94b2-b111013a68bb)
 * [Making a Windows 11 Virtual Machine Pt 2](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=04618ad4-c7d6-4353-83b5-b114013993a0)
+* [Using pfSense Web Interface](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=9e6da1e0-6b5e-48d7-889b-b116013a0f06)
 
 ## Network Diagram Hints:
 I expect to see the following things labeled on your network diagram
@@ -11,6 +12,12 @@ I expect to see the following things labeled on your network diagram
 * pfSense WAN interface IP address
 * pfSense LAN interface IP address
 * pfSense DMZ interface IP address
+* LAN network address in CIDR notation
+* DMZ network address in CIDR notation
+* LAN dhcp range for workstations
+* Static IP address for Windows Server
+* Static IP address for Ubuntu Server
+* (Somewhere off to the side) UNI's Internal DNS server IPs for reference
 
 ## Bypassing the Microsoft Account
 For this class, we want to create a local user account instead of a Microsoft account.  As of Spring 2024, the following will work.
@@ -20,3 +27,5 @@ For this class, we want to create a local user account instead of a Microsoft ac
 * Type OOBE\BYPASSNRO (Out Of Box Experience command)
 * The machine will auto-restart, and when you reach the Network page there will be an option for no internet.  You can then create a local account with a username/password.
 * After Windows 11 finishes setting up, be sure to go back into vSphere settings to reconnect the Internet.
+
+
