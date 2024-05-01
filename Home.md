@@ -2,6 +2,9 @@
 
 This is an area where you can quickly get to information about each of the projects and lectures.  This class introduces projects to guide you through setting up servers and network infrastructure in VMWare vSphere, but the networking and server/service concepts are applicable to any environment.
 
+## Syllabus
+[Spring 2024 Syllabus](https://github.com/diesburg/system-administration/blob/825747fb3453668fbd0af8afe08f6ef8a616a5d6/syllabus.pdf)
+
 ## General Lectures
 
 The following lectures will be given in class, but are also linked here for quick access when needed.
