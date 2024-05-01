@@ -9,3 +9,4 @@
 ## IP Address Settings
 * Please fill in the proper IP address, Subnet mask, and Default gateway.  Your IP address should be 10.161.<vSphere folder number>.<host number you assign>.  The Subnet mask should be 255.255.255.0 if your network is a /24.  The default gateway should be 10.161.<vSphere folder number>.1  The gateway is the way "out" to the Internet, and by common configuration, should almost always be .1
 * UNI's internal DNS servers are 10.120.16.10 and 10.120.16.11 (yes, these are in a private subnet space)
+* Never trust the Internet symbol in your toolbar!  Instead, click in the search area and type "cmd" without the quotes.  This brings up a command shell.  Try to "ping" IP addresses and domain names like google.com to make sure things are connected.
