@@ -1,7 +1,5 @@
 # Welcome to the system-administration wiki!
 
-![](https://www.cs.uni.edu/~diesburg/courses/cs3430_sp20/images/linux-terminal.png)
-
 This is an area where you can quickly get to information about each of the projects and lectures.  This class introduces projects to guide you through setting up servers and network infrastructure in VMWare vSphere, but the networking and server/service concepts are applicable to any environment.
 
 ## General Lectures
