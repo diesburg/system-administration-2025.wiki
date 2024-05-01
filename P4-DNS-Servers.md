@@ -7,11 +7,11 @@
 * You must "forward" DNS requests that you do not know (are not yet cached).
 * Turn off DNSSEC
 * Make sure you are forwarding to UNI's servers of 10.16.120.10 and 10.16.120.11 in pfSense General Settings.
-* Don't forget to set the LAN and DMZ machines to use pfSense as the DNS instead of the UNI servers.  Check this by issuing: `nslookup google.com`
+* Don't forget to set the LAN and DMZ machines to use pfSense as the DNS instead of the UNI servers.  Check this by issuing: `nslookup google.com` in a cmd window or terminal.
 
 ## Hints for External DNS Server (General):
 * If you are using bind9, make sure your trusted zones include LAN/DMZ/and WAN subnets
-* You must forward DNS requests that you do not know
+* You must forward DNS requests that you do not know.  [Windows Server Forwarders](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=a40447f1-6f07-4ccb-9e6c-b1410126c51b)
 * You must have at least one A record and one reverse ptr for your domain
 * Pick a domain that does not exist (e.g. nslookup fails on the regular internet)
 * I'll want to test the DNS server from the LAN, DMZ, and WAN.  This means you need a test machine on the WAN and should port-forward (see section below)
