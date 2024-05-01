@@ -1,6 +1,6 @@
 # Welcome to the system-administration wiki!
 
-This is an area where you can quickly get to information about each of the projects and lectures.
+This is an area where you can quickly get to information about each of the projects and lectures.  This class introduces projects to guide you through setting up servers and network infrastructure in VMWare vSphere, but it is applicable to any cloud environment.
 
 ## General Lectures
 
