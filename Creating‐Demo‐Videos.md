@@ -6,5 +6,5 @@ If you don't have access to a personal computer with at least a microphone to re
 
 The following videos demonstrate how to either use Pnaopto or Zoom to create your demo videos, upload them to the class Pnaopto folder, and get the URL to share in your assignment submission.  Each video also discusses installing Panopto/Zoom on your own computers if necessary.
 
-*(Using Panopto to record your demo videos)[https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=b4ff2f61-f3de-448f-9127-b264014984cc]
-*(Using Zoom to record your demo videos) [https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=f8027db9-c91d-49ef-b158-b26401676c85]
+* [Using Panopto to record your demo videos] (https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=b4ff2f61-f3de-448f-9127-b264014984cc)
+* [Using Zoom to record your demo videos] (https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=f8027db9-c91d-49ef-b158-b26401676c85)
