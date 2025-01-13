@@ -5,9 +5,9 @@
 
 ## Demo Video:
 * Log into your server.  You do not have to run the following commands with sudo.
-* Run the command 'ip a' so that I can see your IP address
-* Run the command 'resolvctl status' so that I can see your dns servers
-* Run the command ping -c 3 www.google.com so that I can see you are connected to the Internet.
+* Run the command `ip a` so that I can see your IP address
+* Run the command `resolvctl status` so that I can see your dns servers
+* Run the command `ping -c 3 www.google.com` so that I can see you are connected to the Internet.
 
 ## Configuration Hints:
 * If you want to change the network IP after installation, you need to go into /etc/netplan/ and edit the .yaml file.  Then issue 'sudo netplan apply' on the command line.
