@@ -14,6 +14,6 @@ Week 10 | Mon: P7(B) Active Directory Shared Folders
 Week 11 | Mon: P8 Configure a VPN for Remote Workers
 Week 12 | Mon: P9 Propose your own Project
 Week 13 | Mon: Putting the Final Documentation Together
-Week 14 | (Finish Projects and Final Documentation)
-Week 15 |  (Finish Projects and Final Documentation)
+Week 14 | (Work Days - Finish Projects and Final Documentation)
+Week 15 | (Work Days - Finish Projects and Final Documentation)
 
