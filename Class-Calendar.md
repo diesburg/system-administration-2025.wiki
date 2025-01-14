@@ -1,4 +1,4 @@
-The following calendar is subject to change. I plan to introduce a new project most weeks on Mondays, with Wednesdays and Fridays being work days. Projects 1-3 must be done in order, but projects can be done in any order after that. Any week that does not contain a project introduction has work days on all 3 days. Please refer to the Panopto link to review recordings of these lectures after they are introduced.
+The following calendar is subject to change. I plan to introduce a new project most weeks on Mondays, with Wednesdays and Fridays being work days. Please refer to the project wiki pages to get more information about each project.
 Week | Topics
 -- | --
 Week 1 | Wed: Syllabus and project overviews<br>Fri: Using vsphere and creating a VM / Getting vpn access
