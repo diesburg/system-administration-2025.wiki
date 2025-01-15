@@ -1,4 +1,4 @@
-# Creating Demo Videos
+## Creating Demo Videos
 
 Each completed project will require project documentation (linked in your class google folder) and a demo video to demonstrate your project is working.  You can use any screen recording software you wish, but I do recommend either Panopto or Zoom.  Panopto needs at minimum a microphone, and Zoom typically requires both a microphone and camera.  Don't worry - the demos do not have to be "production quality".  I'm just interested in seeing that your setup/project works.
 
@@ -8,6 +8,8 @@ The following videos demonstrate how to either use Pnaopto or Zoom to create you
 
 * [Using Panopto to record your demo videos](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=b4ff2f61-f3de-448f-9127-b264014984cc)
 * [Using Zoom to record your demo videos](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=f8027db9-c91d-49ef-b158-b26401676c85)
+
+## Panopto Upload Link
 
 Here is a direct link to the folder where you can upload/drag your finished demo video file (mp4):
 * [Direct Panopto assignment folder link](https://uni.hosted.panopto.com/Panopto/Pages/Sessions/List.aspx#folderID=%2217424cb8-c7fe-4a10-9213-b264013f7eff%22)
