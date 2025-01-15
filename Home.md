@@ -4,7 +4,7 @@ This is an area where you can quickly get to information about each of the proje
 
 ## Start Here
 Here are some helpful links, including the syllabus and class calendar.
-* [Spring 2025 Syllabus](https://github.com/diesburg/system-administration-2025/blob/b7a082ef111d011f8830011142b111c9445f3227/syllabus.pdf)
+* [Spring 2025 Syllabus](../blob/master/syllabus.pdf)
 * [Demo Video Help](Creating‐Demo‐Videos)
 * [Class Calendar](Class-Calendar)
 * Class Google Folders
