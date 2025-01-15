@@ -2,18 +2,19 @@ The following calendar is subject to change. I plan to introduce a new project 
 Week | Topics
 -- | --
 Week 1 | Wed: Syllabus and project overviews<br>Fri: Using vsphere and creating a VM / Getting vpn access
-Week 2 | Mon: P1 Linux Server<br>Wed: IPv4 Review Lecture (see Google Folder for Google Slides)
-Week 3 | Mon: P2 Windows Server
-Week 4 | Mon: P3 Networking Setup and Charts<br>Wed: P3 Installing and Configuring pfsense<br>Fri: P3 Installing Windows 11
-Week 5 | (Continue with P3 all week)
-Week 6 | Mon: P4 Internal DNS Server
-Week 7 | Mon: P5 External DNS Server
-Week 8 | Mon: P6 Static HTTPS Webserver
-Week 9 | Mon: P7(A) Active Directory Domain Controller Setup and User Authentication
-Week 10 | Mon: P7(B) Active Directory Shared Folders
-Week 11 | Mon: P8 Configure a VPN for Remote Workers
-Week 12 | Mon: P9 Propose your own Project
-Week 13 | Mon: Putting the Final Documentation Together
+Week 2 | Mon: <mark>**P1 Linux Server (1 activity point, due by Monday of Week 4)**</mark><br>Wed: IPv4 Review Lecture (see Google Folder for Google Slides)
+Week 3 | Mon: <mark>**P2 Windows Server (1 activity point, due by Monday of Week 5)**</mark>
+Week 4 | Mon: <mark>**P3 Networking Setup and Charts (3 activity points, due by Monday of Week 7)**</mark><br>Wed: P3 Installing and Configuring pfsense<br>Fri: P3 Installing Windows 11
+Week 5 | (Continue with P3 all Week)
+Week 6 | Mon: <mark>**P4 Internal DNS Server (1 point, due by Monday of Week 8)**</mark>
+Week 7 | Mon: <mark>**P5 External DNS Server (2 points, due by Monday of Week 10)**</mark>
+Week 8 | (work week)
+Spring Break |
+Week 9 | Mon: <mark>**P6 Static HTTPS Webserver (2 points, due by Monday of Week 11)**</mark>
+Week 10 | Mon: <mark>**P7(A) Active Directory Domain Controller Setup and User Authentication (2 points, due by Monday of Week 13)**</mark>
+Week 11 | Mon: <mark>**P7(B) Active Directory Shared Folders (1 point, due by Monday of Week 14)**</mark>
+Week 12 | Mon: <mark>**P8 Configure a VPN for Remote Workers (2 points, due by Monday of Week 15)**</mark>
+Week 13 | Mon: <mark>**Putting the Final Documentation Together (due by Friday of Week 15)**</mark>
 Week 14 | (Work Days - Finish Projects and Final Documentation)
 Week 15 | (Work Days - Finish Projects and Final Documentation)
 
