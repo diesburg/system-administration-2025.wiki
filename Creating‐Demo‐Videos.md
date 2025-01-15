@@ -8,3 +8,6 @@ The following videos demonstrate how to either use Pnaopto or Zoom to create you
 
 * [Using Panopto to record your demo videos](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=b4ff2f61-f3de-448f-9127-b264014984cc)
 * [Using Zoom to record your demo videos](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=f8027db9-c91d-49ef-b158-b26401676c85)
+
+Here is a direct link to the folder where you can upload/drag your finished demo video file (mp4):
+* [Direct Panopto assignment folder link](https://uni.hosted.panopto.com/Panopto/Pages/Sessions/List.aspx#folderID=%2217424cb8-c7fe-4a10-9213-b264013f7eff%22)
