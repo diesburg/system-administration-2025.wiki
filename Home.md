@@ -1,10 +1,10 @@
-# Welcome to the system-administration wiki!
+# Welcome to the system-administration wiki for Spring 2025!
 
 This is an area where you can quickly get to information about each of the projects and lectures.  This class introduces projects to guide you through setting up servers and network infrastructure in VMWare vSphere, but the networking and server/service concepts are applicable to any environment.
 
 ## Start Here
 Here are some helpful links, including the syllabus and class calendar.
-* [Spring 2024 Syllabus](syllabus.pdf)
+* [Spring 2025 Syllabus](https://github.com/diesburg/system-administration-2025/blob/b7a082ef111d011f8830011142b111c9445f3227/syllabus.pdf)
 * [Demo Video Help](Creating‐Demo‐Videos)
 * [Class Calendar](Class-Calendar)
 * Class Google Folders
