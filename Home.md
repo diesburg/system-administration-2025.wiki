@@ -12,7 +12,7 @@ Here are some helpful links, including the syllabus and class calendar.
 
 ## General Lectures
 
-The following lectures will be given in class, but are also linked here for quick access when needed.  (They will be linked after the live lecture in class.)
+The following lectures will be given in class, but are also linked here for quick access when needed.  (They will be linked after the live lecture in class.)  Lectures pertaining to specific projects can be found in the project wiki pages.
 
 * Syllabus and project overviews
 * Using vsphere and creating a VM / Getting vpn access
@@ -27,11 +27,12 @@ Each project below contains project information, the project explanation video, 
 
 * [P1 Linux Server](P1-Linux-Server)
 * [P2 Windows Server](P2-Windows-Server)
-* [P3 Network Setup](P3-Network-Chart-and-Setup)
-* [P4(A) and (B) DNS Servers](P4-DNS-Servers)
-* [P5 Static HTTPS Webserver](P5-Static-HTTPS-Webserver)
-* [P6(A and B) Active Directory Domain Controller](P6-Active-Directory-Domain-Controller)
-* [P7 Create a New Project](P7-Create-New-Project)
-* [P8 VPN](P8-VPN)
-
+* P3A Create a Network Diagram
+* P3B Network Setup
+* P4 Internal Caching DNS Server
+* P5 External DNS Server
+* P6 Static HTTPS Webserver
+* P7A Active Directory Setup and Authentication
+* P7B Active Directory Roaming Profiles
+* P8 Configure a VPN for Remote Workers
  
