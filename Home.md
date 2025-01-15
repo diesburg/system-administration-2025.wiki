@@ -11,7 +11,7 @@ Here are some helpful links, including the syllabus and class calendar.
 
 ## General Lectures
 
-The following lectures will be given in class, but are also linked here for quick access when needed.
+The following lectures will be given in class, but are also linked here for quick access when needed.  (They will be linked after the live lecture in class.)
 
 * Syllabus and project overviews
 * Using vsphere and creating a VM / Getting vpn access
