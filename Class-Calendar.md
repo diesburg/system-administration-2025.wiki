@@ -4,8 +4,10 @@ Week | Topics
 Week 1 | Wed: Syllabus and project overviews<br>Fri: Using vsphere and creating a VM / Getting vpn access
 Week 2 | Mon: <mark>**P1 Linux Server (1 activity point, due by Monday of Week 4)**</mark><br>Wed: IPv4 Review Lecture (see Google Folder for Google Slides)
 Week 3 | Mon: <mark>**P2 Windows Server (1 activity point, due by Monday of Week 5)**</mark>
-Week 4 | Mon: <mark>**P3 Networking Setup and Charts (3 activity points, due by Monday of Week 7)**</mark><br>Wed: P3 Installing and Configuring pfsense<br>Fri: P3 Installing Windows 11
-Week 5 | (Continue with P3 all Week)
+Week 4 | Mon: <mark>**P3A Create a Network Diagram (1 activity point, due Monday of Week 6)**</mark> <br>
+         Wed: <mark>**P3B Networking Setup (2 activity points, due by Monday of Week 7)**</mark>   <br>
+         Fri: Installing and Configuring pfsense
+Week 5 | Mon: Installing Windows 11
 Week 6 | Mon: <mark>**P4 Internal DNS Server (1 point, due by Monday of Week 8)**</mark>
 Week 7 | Mon: <mark>**P5 External DNS Server (2 points, due by Monday of Week 10)**</mark>
 Week 8 | (work week)
