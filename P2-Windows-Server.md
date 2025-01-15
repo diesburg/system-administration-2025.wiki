@@ -1,6 +1,6 @@
 ## Project Links:
-* [Project Specification](https://github.com/diesburg/system-administration/blob/9e2cd09288290b85bfccde50502546d9e5862c10/P2_Getting_Started_With_Windows_Server.pdf)
-* [Project Introduction Video](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=25c6c3a9-8cd7-420a-8764-b10601395095)
+* [Project Specification](../blob/master/P2_Getting_Started_With_Windows_Server.pdf)
+* Project Introduction Video
 
 ## Demo Video
 * Log into your server as administrator.  
@@ -8,7 +8,6 @@
 * Run the command `ipconfig` so that I can see your IP address
 * Run the command `nslookup` so that I can see your dns servers, then type `quit` and hit enter to quit the nslookup program.
 * Run the command `ping www.google.com` so that I can see you are connected to the Internet.
-
 
 ## Configuration Hints:
 * This project is relatively straight-forward.  Unlike the Windows 11 virtual machines installed in later projects, Windows Server 2022 does not yet require a TPM.
