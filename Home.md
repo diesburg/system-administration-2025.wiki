@@ -8,6 +8,7 @@ Here are some helpful links, including the syllabus and class calendar.
 * [Demo Video Help](Creating‐Demo‐Videos)
 * [Class Calendar](Class-Calendar)
 * Class Google Folders
+* [Debugging Groups](Debugging-Groups)
 
 ## General Lectures
 
