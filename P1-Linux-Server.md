@@ -1,7 +1,7 @@
 ## Project Links:
-* [Project Specification](https://github.com/diesburg/system-administration/blob/9e2cd09288290b85bfccde50502546d9e5862c10/P1_Getting_Started_With_Linux.pdf)
-* [Project Introduction Video #1]
-* [Project Introduction Video #2]
+* [Project Specification](../blob/master/P1_Getting_Started_With_Linux.pdf)
+* Project Introduction Video #1
+* Project Introduction Video #2
 
 ## Demo Video:
 * Log into your server.  You do not have to run the following commands with sudo.
