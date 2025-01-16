@@ -7,7 +7,7 @@ Here are some helpful links, including the syllabus and class calendar.
 * [Spring 2025 Syllabus](../blob/master/syllabus.pdf)
 * [Demo Video Help](Creating‐Demo‐Videos)
 * [Class Calendar](Class-Calendar)
-* Class Google Folders
+* [Class Google Folders](https://drive.google.com/drive/folders/1beVqekAeYBm7sJQ7RTHvWUpgNOMa0Qii?usp=drive_link)
 * [Debugging Groups](Debugging-Groups)
 
 ## General Lectures
