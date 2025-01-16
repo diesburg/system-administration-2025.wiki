@@ -18,6 +18,7 @@ The following lectures will be given in class, but are also linked here for quic
 * Using vsphere and creating a VM / Getting vpn access
 * Installing VMware Tools to make VMs Faster
 * IPv4 Review Lecture
+  * [Google Slides](https://docs.google.com/presentation/d/1g9FUr2Uad36jlEghhWOkd3vnK1u7M33Uau5frbMVCyw/edit?usp=sharing)
 * Putting the Final Documentation Together
 * Example Final Documentation
 
