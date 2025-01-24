@@ -15,7 +15,7 @@ Here are some helpful links, including the syllabus and class calendar.
 The following lectures will be given in class, but are also linked here for quick access when needed.  (They will be linked after the live lecture in class.)  Lectures pertaining to specific projects can be found in the project wiki pages.
 
 * [Syllabus and project overviews](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=8a8c5f77-b38c-4544-969a-b26d0128c06e)
-* Using vsphere and creating a VM / Getting vpn access
+* Using vsphere and creating a VM 
 * Installing VMware Tools to make VMs Faster
 * IPv4 Review Lecture
   * [Google Slides](https://docs.google.com/presentation/d/1g9FUr2Uad36jlEghhWOkd3vnK1u7M33Uau5frbMVCyw/edit?usp=sharing)
