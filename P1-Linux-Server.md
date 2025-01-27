@@ -1,7 +1,7 @@
 ## Project Links
 * [Project Specification](../blob/master/P1_Getting_Started_With_Linux.pdf)
 * [Project Introduction Video #1](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=a0382665-84b6-447f-baaa-b26f0131260d)
-* Project Introduction Video #2
+* [Project Introduction Video #2](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=b47316aa-19dd-4326-9133-b2720129b01f)
 
 ## Demo Video
 Take a look here for [help creating your first demo video](Creating-Demo-Videos).
