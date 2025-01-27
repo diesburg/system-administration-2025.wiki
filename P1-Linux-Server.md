@@ -4,6 +4,7 @@
 * Project Introduction Video #2
 
 ## Demo Video
+Take a look here for [help creating your first demo video](Creating‐Demo‐Videos).
 * Log into your server.  You do not have to run the following commands with sudo.
 * Run the command `ip a` so that I can see your IP address
 * Run the command `resolvctl status` so that I can see your dns servers
