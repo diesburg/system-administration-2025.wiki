@@ -12,4 +12,4 @@ Whenever you have a troubleshooting question for me, I'll first ask if you've tr
 ## Current debugging groups
 
 The following links to the current debugging groups in the class.
-* Debugging Group Link
+* [Debugging Group Link](https://docs.google.com/document/d/1dDLGZmWGeUGauaF5_7WhELsU8aer7BaRFLMH8J19j_c/edit?usp=sharing)
