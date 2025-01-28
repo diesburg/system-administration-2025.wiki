@@ -7,7 +7,7 @@
 Take a look here for [help creating your first demo video](Creating-Demo-Videos).
 * Log into your server.  You do not have to run the following commands with sudo.
 * Run the command `ip a` so that I can see your IP address
-* Run the command `resolvctl status` so that I can see your dns servers
+* Run the command `resolvectl status` so that I can see your dns servers
 * Run the command `ping -c 3 www.google.com` so that I can see you are connected to the Internet.
 
 ## Configuration Hints
