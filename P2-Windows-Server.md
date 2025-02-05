@@ -1,6 +1,7 @@
 ## Project Links:
 * [Project Specification](../blob/master/P2_Getting_Started_With_Windows_Server.pdf)
 * [Project Introduction Video](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=4100bb3a-b2f5-4dcc-ba80-b27901296335)
+* [Configuring Networking and Installing VMware Tools](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=cd6e5669-5f26-4fc9-a019-b27b011e9bd3)
 
 ## Demo Video
 * Log into your server as administrator.  
