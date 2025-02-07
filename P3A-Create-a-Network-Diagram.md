@@ -1,5 +1,5 @@
 ## Project Links:
-* [Project Specification](https://github.com/diesburg/system-administration/blob/9e2cd09288290b85bfccde50502546d9e5862c10/P3_Setting_up_a_Network.pdf)
+* [Project Specification](../blob/master/P3A_Creating_a_Network_Diagram.pdf)
 * Project Introduction Video #1
 
 ## Network Diagram Hints:
