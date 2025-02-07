@@ -29,7 +29,7 @@ Each project below contains project information, the project explanation video, 
 * [P1 Linux Server](P1-Linux-Server)
 * [P2 Windows Server](P2-Windows-Server)
 * [P3A Create a Network Diagram](P3A-Create-a-Network-Diagram)
-* P3B Network Setup
+* [P3B Network Setup](P3B-Setting-up-a-Network)
 * P4 Internal Caching DNS Server
 * P5 External DNS Server
 * P6 Static HTTPS Webserver
