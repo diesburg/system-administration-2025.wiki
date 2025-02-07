@@ -19,7 +19,7 @@ I expect to see the following things labeled on your network diagram
 * Log onto eLearning and go to this class
 * Click into the Project Submission Area folder
 * Select the correct project link
-* Paste the link to your network diagram in the submission area by the deadline.  Important: Make sure you are set to share it with sarah.diesburg@uni.edu.
+* Paste the link to your network diagram in the submission area by the deadline.  **Important: Make sure you are set to share it with my email address so I can actually grade it**.
 
 If you do not submit hte link before the project deadline, you will only be eligible for half points for the project.
 
