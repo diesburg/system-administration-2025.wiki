@@ -17,7 +17,7 @@ The following lectures will be given in class, but are also linked here for quic
 * [Syllabus and project overviews](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=8a8c5f77-b38c-4544-969a-b26d0128c06e)
 * [Using vsphere and creating a VM](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=b97dceef-ace2-4a01-9063-b26f0128b51b) 
 * [Installing VMware Tools to make VMs Faster](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=cd6e5669-5f26-4fc9-a019-b27b011e9bd3) - Note: see 2nd half of video
-* IPv4 Review Lecture
+* [IPv4 Review Lecture](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=1bda0a6a-f095-4e57-a9db-b2760128bce0)
   * [Google Slides](https://docs.google.com/presentation/d/1g9FUr2Uad36jlEghhWOkd3vnK1u7M33Uau5frbMVCyw/edit?usp=sharing)
 * Putting the Final Documentation Together
 * Example Final Documentation
