@@ -1,5 +1,5 @@
 ## Project Links:
-* Project Specification
+* [Project Specification](../blob/master/P3B_Setting_up_a_network.pdf)
 * Project Introduction Video #1
 * Creating pfSense Virtual Machine Video
 * Using pfSense Web Interface
