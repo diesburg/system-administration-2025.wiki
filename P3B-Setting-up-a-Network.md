@@ -8,12 +8,10 @@
 
 ## Bypassing the Microsoft Account
 For this class, we want to create a local user account instead of a Microsoft account.  As of Spring 2024, the following will work.
-* Disconnect the Ethernet network in vSphere by unchecking the box
 * Start the setup
-* When prompted for internet, press Shift+F10 (open the command prompt)
+* After selecting Windows 11 Pro, press Shift+F10 (open the command prompt)
 * Type OOBE\BYPASSNRO (Out Of Box Experience command)
 * The machine will auto-restart, and when you reach the Network page there will be an option for no internet.  You can then create a local account with a username/password.
-* After Windows 11 finishes setting up, be sure to go back into vSphere settings to reconnect the Internet.
 
 ## Pinging Windows Machines
 * By default on Windows servers and Windows 11, incoming pings are disabled by default.  You'll have to enable pings in the Windows Firewall (installed on the individual Windows machines, not pfSense).  When looking for ping settings, you might be surprised to find they are in the "printers" area!
