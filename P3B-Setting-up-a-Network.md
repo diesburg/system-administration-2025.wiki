@@ -1,7 +1,7 @@
 ## Project Links:
 * [Project Specification](../blob/master/P3B_Setting_up_a_network.pdf)
 * Project Introduction Video #1
-* Creating pfSense Virtual Machine Video
+* [Creating pfSense Virtual Machine Video](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=96420e99-ee0d-4ec1-8cfc-b2820128e606)
 * Using pfSense Web Interface
 * Making a Windows 11 Virtual Machine 
 * Using pfSense Web Interface
@@ -9,7 +9,7 @@
 ## Bypassing the Microsoft Account
 For this class, we want to create a local user account instead of a Microsoft account.  As of Spring 2024, the following will work.
 * Start the setup
-* After selecting Windows 11 Pro, press Shift+F10 (open the command prompt)
+* When prompted to sign in with a Microsoft account, type shift + F10 to bring up a command line.
 * Type OOBE\BYPASSNRO (Out Of Box Experience command)
 * The machine will auto-restart, and when you reach the Network page there will be an option for no internet.  You can then create a local account with a username/password.
 
