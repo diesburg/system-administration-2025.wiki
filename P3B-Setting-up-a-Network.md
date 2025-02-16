@@ -17,6 +17,10 @@ For this class, we want to create a local user account instead of a Microsoft ac
 ## Pinging Windows Machines
 * By default on Windows servers and Windows 11, incoming pings are disabled by default.  You'll have to enable pings in the Windows Firewall (installed on the individual Windows machines, not pfSense).  When looking for ping settings, you might be surprised to find they are in the "printers" area!
 
+## Changing the IP Address on Ubuntu Server
+* If you want to change the network IP after installation, you need to go into /etc/netplan/ and edit the .yaml file.  Then issue `sudo netplan apply` on the command line.
+* You can edit files by using the command line editor nano.  You save and exit by holding down CTRL plus tapping x.
+
 ## Demo Video
 * Log into the web interface of pfsense
 * Show me the screens with the firewall rules for the LAN, DMZ, and WAN.
