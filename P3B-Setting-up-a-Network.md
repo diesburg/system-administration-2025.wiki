@@ -1,10 +1,9 @@
 ## Project Links:
 * [Project Specification](../blob/master/P3B_Setting_up_a_network.pdf)
-* Project Introduction Video #1
 * [Creating pfSense Virtual Machine Video](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=96420e99-ee0d-4ec1-8cfc-b2820128e606)
-* Using pfSense Web Interface
-* Making a Windows 11 Virtual Machine 
-* Using pfSense Web Interface
+* [Accessing pfSense Web Interface by moving Win 2022 Server into LAN](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=fc0b4076-8380-48c0-b2c7-b284012904bd)
+* [Moving Win 2022 Server into DMZ/Making a Windows 11 Virtual Machine] 
+* [Using pfSense Web Interface]
 
 ## Bypassing the Microsoft Account
 For this class, we want to create a local user account instead of a Microsoft account.  As of Spring 2024, the following will work.
