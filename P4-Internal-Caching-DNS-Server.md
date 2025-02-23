@@ -1,6 +1,6 @@
 ## Project Links:
-* [Project Specification](../blob/master/(A-B)_Configure_a_DNS_Server.pdf)
-* [Project Introduction Video](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=86999dff-6e45-4593-8c2c-b122013941f7)
+* [Project Specification](../blob/master/P4_Configure_an_Internal_Caching_DNS_Server.pdf)
+* [Project Introduction Video]
 
 ## Hints for Internal Caching DNS Server (using pfsense):
 * If you are using pfSense, use the "DNS Resolver".
