@@ -16,7 +16,7 @@
 ## Demo Video
 * Log into your Linux server.  You do not have to run the following commands with sudo.
   * Run the command `ip a` so that I can see your IP address
-  * Run the command `resolvectl status` so that I can see your dns servers
+  * Run the command `resolvectl status` so that I can see your dns server (should be 192.168.1.1)
   * Run the command `ping -c 3 www.google.com` so that I can see you are connected to the Internet.
 
 ## Turning it in
