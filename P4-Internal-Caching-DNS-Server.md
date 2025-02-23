@@ -14,11 +14,10 @@
 * Update both the Windows server and Linux server to use the caching DNS.
 
 ## Demo Video
-* Log into the web interface of pfsense
-* Show me the screens with the firewall rules for the LAN, DMZ, and WAN.
-* On a Windows 11 workstation, ping the other Windows 11 workstation, both servers in the DMZ, the WAN gateway, and www.google.com
-* On the Linux server, ping the Windows server, both workstations in the LAN (should fail), the WAN gateway, and http://www.google.com/
-* On the Windows server, ping the Linux server, both workstations in the LAN (should fail), the WAN gateway, and http://www.google.com/
+* Log into your Linux server.  You do not have to run the following commands with sudo.
+  * Run the command `ip a` so that I can see your IP address
+  * Run the command `resolvectl status` so that I can see your dns servers
+  * Run the command `ping -c 3 www.google.com` so that I can see you are connected to the Internet.
 
 ## Turning it in
 * Log onto eLearning and go to this class
