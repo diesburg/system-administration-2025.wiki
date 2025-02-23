@@ -8,3 +8,26 @@
 * Turn off DNSSEC
 * Make sure you are forwarding to UNI's servers of 10.16.120.10 and 10.16.120.11 in pfSense General Settings.
 * Don't forget to set the LAN and DMZ machines to use pfSense as the DNS instead of the UNI servers.  Check this by issuing: `nslookup google.com` in a cmd window or terminal.
+
+## Settings you should update
+* Update both Windows 11 desktops to use the caching DNS instead of UNI's DNS servers.  How?  You'll have to update the dhcp service in pfsense to give out the caching DNS address instead.
+* Update both the Windows server and Linux server to use the caching DNS.
+
+## Demo Video
+* Log into the web interface of pfsense
+* Show me the screens with the firewall rules for the LAN, DMZ, and WAN.
+* On a Windows 11 workstation, ping the other Windows 11 workstation, both servers in the DMZ, the WAN gateway, and www.google.com
+* On the Linux server, ping the Windows server, both workstations in the LAN (should fail), the WAN gateway, and http://www.google.com/
+* On the Windows server, ping the Linux server, both workstations in the LAN (should fail), the WAN gateway, and http://www.google.com/
+
+## Turning it in
+* Log onto eLearning and go to this class
+* Click into the Project Submission Area folder
+* Select the correct project link
+* Paste two links into the submission area by the deadline:
+  * Link to your project documentation in google drive
+  * Link to your demo video.
+
+If you do not submit both links before the project deadline, you will only be eligible for half points for the project.
+
+I will either give you full credit (or half points if turned in late) or a zero grade with feedback.  If you receive a zero grade, it means you need to take a look at my feedback, fix what was missed, and resubmit the project.  You can resubmit the project after the deadline and still receive full points as long as you initially submitted something before the deadline.  Often times, what is missing is something small in the documentation or demo, and it does not take long to fix.  Once I receive your resubmission, I'll check your work again.
