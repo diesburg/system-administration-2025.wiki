@@ -22,3 +22,18 @@
 There are two important configurations you need to make to make sure a machine from your WAN (private subnet) can port-forward to a DNS server in your DMZ (private subnet):
 1. Go into your pfSense browser menu.  Interfaces -> WAN.  Scroll to the second-to-last checkbox and uncheck "Block private networks".  Save.
 2. Go into your pfSense browser menu.  System -> Advanced -> "Firewall & NAT" tab.  In the Network Address Translation box, look for "NAT Reflection Mode for Port Fowards".  Select Pure Nat.  Also check the box for "Enable NAT Reflection for 1:1 NAT".
+
+
+## Demo Video
+* Log into your external DNS server (could be Linux or Windows).  Bring up a command window or command line.  Substitute <your-domain> with your custom domain name in the commands below.
+  * Run the command `nslookup <your-domain>`.  This command should resolve to your external DNS server.  (It's ok if it resolves to a localhost IP address). 
+  * Run the command `ping www.google.com` so that I can see you are *still* connected to the Internet.
+* Log into the other server and bring up a command window or command line.  
+  * Run the command `nslookup <your-domain>`.  This command should resolve to your external DNS server. 
+  * Run the command `ping www.google.com` so that I can see you are *still* connected to the Internet.
+* Log into one of your two Windows 11 Desktops in the LAN (I will take it on faith the other is configured the same).  Bring up a command window.
+  * Run the command `nslookup <your-domain>`.  This command should resolve to your external DNS server. 
+  * Run the command `ping www.google.com` so that I can see you are *still* connected to the Internet.
+* Log onto your WAN Windows 11 machine.  (Hint: This machine should be configured to use the external port-forwarded interface to pfsense as it's first DNS server, then one of the UNI DNS servers as the second DNS server.)
+  * Run the command `nslookup <your-domain>`.  This command should resolve to your external DNS server. 
+  * Run the command `ping www.google.com` so that I can see you are *still* connected to the Internet.
