@@ -1,5 +1,5 @@
 ## Project Links:
-* [Project Specification]
+* [Project Specification](../blob/master/P5_Configure_an_External_DNS_Server.pdf)
 * [Project Introduction Video]
 
 ## Hints for External DNS Server (General):
