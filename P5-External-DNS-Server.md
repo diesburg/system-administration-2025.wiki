@@ -37,3 +37,16 @@ There are two important configurations you need to make to make sure a machine f
 * Log onto your WAN Windows 11 machine.  (Hint: This machine should be configured to use the external port-forwarded interface to pfsense as it's first DNS server, then one of the UNI DNS servers as the second DNS server.)
   * Run the command `nslookup <your-domain>`.  This command should resolve to your external DNS server. 
   * Run the command `ping www.google.com` so that I can see you are *still* connected to the Internet.
+
+## Turning it in
+* Log onto eLearning and go to this class
+* Click into the Project Submission Area folder
+* Select the correct project link
+* Paste two links into the submission area by the deadline:
+  * Link to your project documentation in google drive
+  * Link to your demo video.
+* Also be sure to update your network diagram, even though you don't need to turn in the link.
+
+If you do not submit both links before the project deadline, you will only be eligible for half points for the project.
+
+I will either give you full credit (or half points if turned in late) or a zero grade with feedback.  If you receive a zero grade, it means you need to take a look at my feedback, fix what was missed, and resubmit the project.  You can resubmit the project after the deadline and still receive full points as long as you initially submitted something before the deadline.  Often times, what is missing is something small in the documentation or demo, and it does not take long to fix.  Once I receive your resubmission, I'll check your work again.
