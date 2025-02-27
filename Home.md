@@ -31,7 +31,7 @@ Each project below contains project information, the project explanation video, 
 * [P3A Create a Network Diagram](P3A-Create-a-Network-Diagram)
 * [P3B Network Setup](P3B-Setting-up-a-Network)
 * P4 Internal Caching DNS Server
-* P5 External DNS Server
+* [P5 External DNS Server](P5-External-DNS-Server)
 * P6 Static HTTPS Webserver
 * P7A Active Directory Setup and Authentication
 * P7B Active Directory Roaming Profiles
