@@ -7,7 +7,7 @@ Week 3 | Mon: <mark>**P2 Windows Server (1 activity point, due by Monday of Week
 Week 4 | Mon: <mark>**P3A Create a Network Diagram (1 activity point, due Monday of Week 6)**</mark><br>Wed: <mark>**P3B Setting up a Network (2 activity points, due by Monday of Week 7)**</mark><br> Fri: Installing and Configuring pfsense
 Week 5 | Wed: Installing Windows 11
 Week 6 | Mon: <mark>**P4 Internal Caching DNS Server (1 point, due by Monday of Week 8)**</mark>
-Week 7 | Wed: <mark>**P5 External DNS Server (2 points, due by Monday of Week 10)**</mark>
+Week 7 | Fri: <mark>**P5 External DNS Server (2 points, due by Monday of Week 10)**</mark>
 Week 8 | (work week)
 Spring Break |
 Week 9 | Mon: <mark>**P6 Static HTTPS Webserver (2 points, due by Monday of Week 11)**</mark>
