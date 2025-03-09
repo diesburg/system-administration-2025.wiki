@@ -25,8 +25,8 @@
   * Run the command `ping www.google.com` so that I can see you are connected to the Internet.
 * Log into one of your two Windows 11 Desktops (I will take it on faith the other is configured the same)
   * Click in the search bar, type `cmd`, and hit enter to bring up a command prompt.
-  * Run the command `ipconfig` so that I can see your IP address (should be 192.168.1.1)
-  * Run the command `nslookup` so that I can see your dns servers, then type `quit` and hit enter to quit the nslookup program. (should be 192.168.2.1)
+  * Run the command `ipconfig` so that I can see your IP address 
+  * Run the command `nslookup` so that I can see your dns servers, then type `quit` and hit enter to quit the nslookup program. (should be 192.168.1.1)
   * Run the command `ping www.google.com` so that I can see you are connected to the Internet.
 
 
