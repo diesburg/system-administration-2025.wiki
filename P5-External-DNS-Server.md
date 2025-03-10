@@ -1,7 +1,7 @@
 ## Project Links:
 * [Project Specification](../blob/master/P5_Configure_an_External_DNS_Server.pdf)
 * [Project Introduction Video - Inside the LAN and DMZ](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=47d1760b-fe30-42ac-9cc6-b29901298e0c)
-* [Project Introduction Video - Getting it to work in the WAN with port forwarding]
+* [Project Introduction Video - Getting it to work in the WAN with port forwarding](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=5d26f7c1-67d8-4a04-998d-b29c011acb84)
 
 ## Hints for External DNS Server (General):
 * If you are using bind9, make sure your trusted zones include LAN/DMZ/and WAN subnets
