@@ -6,7 +6,7 @@
 * If you are using pfSense, use the "DNS Resolver".
 * You must "forward" DNS requests that you do not know (are not yet cached).
 * Turn off DNSSEC
-* Make sure you are forwarding to UNI's servers of 10.16.120.10 and 10.16.120.11 in pfSense General Settings.
+* Make sure you are forwarding to UNI's servers of 10.120.16.10 and 10.120.16.11 in pfSense General Settings.
 * Don't forget to set the LAN and DMZ machines to use pfSense as the DNS instead of the UNI servers.  Check this by issuing: `nslookup google.com` in a cmd window or terminal.
 
 ## Settings you should update
