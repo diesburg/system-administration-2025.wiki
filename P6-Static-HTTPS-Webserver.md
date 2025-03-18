@@ -1,6 +1,7 @@
 ## Project Links:
 * [Project Specification]
-* [Project Introduction Video](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=75499b3a-b5ea-41d2-904c-b12901392ffa)
+* [Project Introduction Video](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=75499b3a-b5ea-41d2-904c-b12901392ffa) - Note: this is a video from last semester, so the class website and blackboard will look a little different.  Watch this to get an idea of what you need to do for the project.
+
 
 ## Configuration Hints:
 * This project requires port-forwarding from the WAN to the webserver on the DMZ
