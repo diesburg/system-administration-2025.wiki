@@ -1,6 +1,6 @@
 ## Project Links:
 * [Project Specification](../blob/master/P6_Serve_static_web_content_securely.pdf)
-* [Project Introduction Video](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=75499b3a-b5ea-41d2-904c-b12901392ffa) - Note: this is a video from last semester, so the class website and blackboard will look a little different.  Watch this to get an idea of what you need to do for the project.
+* [Project Introduction Video](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=6c366ffb-8f31-42e1-9d02-b2ac0118c88f)
 
 
 ## Configuration Hints:
