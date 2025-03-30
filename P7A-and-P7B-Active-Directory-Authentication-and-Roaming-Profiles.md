@@ -7,6 +7,7 @@
 * Here is a nice guide on how to add your Workstations to the domain once you've promoted Windows 2022 to an AD server: https://woshub.com/add-computer-to-active-directory-domain/
 * If you used Linux/bind9 as your DNS server, you need to change your DNS Windows 11 Workstation settings to now point to the Windows domain controller first.  (Windows uses DNS in a hacky way to make active directory work.)
 * Take a snapshot in vSphere of your Windows 2022 server before you begin.
+  * Here is an article to show you how. https://support.microsoft.com/en-us/windows/rename-your-windows-device-750bc75d-8ff8-e99a-b9dc-04dff566ae74
 * Make sure both of your LAN workstations have different names.
 * After adding your LAN workstations to your domain, it's a great idea to remove the local users accounts (only leaving Administrator).
 * Active directory actually connects computers to a domain using DNS.  When Windows server asks you to create a domain name, make sure it is different than the ones you've used before.  Something like ad.net or ad.loc is fine.
