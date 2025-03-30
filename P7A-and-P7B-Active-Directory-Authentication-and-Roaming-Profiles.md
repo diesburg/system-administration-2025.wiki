@@ -11,9 +11,10 @@
 * After adding your LAN workstations to your domain, it's a great idea to remove the local users accounts (only leaving Administrator).
 * Active directory actually connects computers to a domain using DNS.  When Windows server asks you to create a domain name, make sure it is different than the ones you've used before.  Something like ad.net or ad.loc is fine.
 
-## Demo Video
+## Demo Video for 7A
+* For the purpose of this demonstration, you should have two windows 11 workstations connected to the domain and two active directory users. 
 * Log into one of your Windows 11 Workstations. (Make sure your other Windows 11 workstation is configured the same way, even though I don't make you show it on the demo video this time.)
-  * Log in with a new active directory user.  Make sure your login screen shows that the windows 11 workstation is connected to a domain.
+  * Log in with the first active directory user.  Make sure your login screen shows that the windows 11 workstation is connected to a domain.
   * Log out.
   * Log in with the second active directory user.
   * Log out.
@@ -21,13 +22,23 @@
   * Navigate to Local Users and Groups
   * Show me that the active directory users are no longer local users (you have deleted them)
 
+## Demo Video for 7B
+* For the purpose of this demonstration, you should have two windows 11 workstations connected to the domain and two active directory users. 
+* Log into the first Windows 11 Workstation with the first active directory user. 
+  * Use notepad to create a user1.txt file on the desktop and another user1.txt file in their Documents folder.  Make sure to save the text files.  (They can contain anything.)
+  * Log out.
+* Log into the first Windows 11 workstation with the second active directory user.
+  * Make sure they can't find the user1.txt file on the Desktop or in the Documents folder.
+  * Log out.
+* Log into the second Windows 11 workstation with the first active directory user.
+  * Make sure they can find the user1.txt file both on the Desktop and in the Documents folder.
 
 ## Turning it in
 * Log onto eLearning and go to this class
-* Click into the Project Submission Area folder
+* Click into the Project Submission Area folder. (Note: there are separate areas for 7A and 7B with different deadlines.)
 * Select the correct project link
 * Paste two links into the submission area by the deadline:
-  * Link to your project documentation in google drive
+  * Link to your project documentation in google drive (Note: You can use the same google doc for both 7A and 7B if you like.)
   * Link to your demo video.
 * Also be sure to update your network diagram, even though you don't need to turn in the link.
 
