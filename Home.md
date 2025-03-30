@@ -33,6 +33,6 @@ Each project below contains project information, the project explanation video, 
 * [P4 Internal Caching DNS Server](P4-Internal-Caching-DNS-Server)
 * [P5 External DNS Server](P5-External-DNS-Server)
 * [P6 Static HTTPS Webserver](P6-Static-HTTPS-Webserver)
-* P7A and P7B Active Directory
+* [P7A and P7B Active Directory](P7A-and-P7B-Active-Directory-Authentication-and-Roaming-Profiles)
 * [P8 Configure a VPN for Remote Workers](P8-VPN)
  
