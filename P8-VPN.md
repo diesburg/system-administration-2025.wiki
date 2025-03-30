@@ -20,7 +20,7 @@
   * Go to the Firewall and click on Rules.  Click on the VPN subnet.  Show me that you have blocked all traffic to the LAN but allowed all other traffic.
 * Go to your WAN Windows 11 machine.
   * Start the VPN to connect to the network.
-  * Open up a command line, run `ipconfig`, and show me that you
+  * Open up a command line, run `ipconfig`, and show me that you are connected via a split tunnel to both the company (with an IP address in the 192.168.3.0/24 subnet) and to the regular internet with a WAN address.  Here is an example to give you an idea of what this looks like. [[https://github.com/diesburg/system-administration-2025/blob/e6486285f603ad84de47d15b0402978328c29204/images/P8_VPN_host.png|VPN-connected]]
 
 
 
