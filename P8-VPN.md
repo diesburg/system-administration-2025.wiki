@@ -1,6 +1,6 @@
 ## Project Links:
-* [Project Specification](https://github.com/diesburg/system-administration/blob/9e2cd09288290b85bfccde50502546d9e5862c10/P8_Configure_a_VPN.pdf)
-* [Project Introduction Video](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=81042172-96a8-49f0-b16a-b155011d00e9)
+* [Project Specification](../blob/master/P8_Configure_a_VPN.pdf)
+* [Project Introduction Video](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=81042172-96a8-49f0-b16a-b155011d00e9) - Note, this is last year's video.  This link will be replaced with this year's video once it is formally introduced in class.
 
 ## Configuration Hints:
 * I highly recommend using pfSense as your VPN server.  It makes the most sense because it is the "edge" device.
@@ -11,7 +11,7 @@
 
 ## Demo Video
 * Log into pfsense, click on Interfaces, and show me that you've created a new IP pool in the 192.168.3.0/24 subnet range.
-  * Show me that you have created a separate 
+  * Show me that you have created a separate VPN interface with a subnet of 192.168.3.0/24 in pfsense for incoming connections.  Note: You do not need a new ethernet card to do this.  It should look something like this: [[../blob/master/images/P8_VPN_interface.png|pfsense-VPN]]
 
 
 ## Turning it in
