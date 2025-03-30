@@ -11,6 +11,26 @@
 * After adding your LAN workstations to your domain, it's a great idea to remove the local users accounts (only leaving Administrator).
 * Active directory actually connects computers to a domain using DNS.  When Windows server asks you to create a domain name, make sure it is different than the ones you've used before.  Something like ad.net or ad.loc is fine.
 
-## How to Test:
-* (For 1 point) Can you show me via the login screens on your LAN workstations that they are connected to the active directory domain and that you can log in with a domain user/password?
-* (For 1 point) Can you log into LAN workstation #1 with user A and create a file.  Log out.  Can you log into LAN workstation #2 with user A and see the new file?  Can user B log into LAN workstation #1 and see user A's file (they shouldn't)?
+## Demo Video
+* Log into one of your Windows 11 Workstations. (Make sure your other Windows 11 workstation is configured the same way, even though I don't make you show it on the demo video this time.)
+  * Log in with a new active directory user.  Make sure your login screen shows that the windows 11 workstation is connected to a domain.
+  * Log out.
+  * Log in with the second active directory user.
+  * Log out.
+  * Log in with local administrator
+  * Navigate to Local Users and Groups
+  * Show me that the active directory users are no longer local users (you have deleted them)
+
+
+## Turning it in
+* Log onto eLearning and go to this class
+* Click into the Project Submission Area folder
+* Select the correct project link
+* Paste two links into the submission area by the deadline:
+  * Link to your project documentation in google drive
+  * Link to your demo video.
+* Also be sure to update your network diagram, even though you don't need to turn in the link.
+
+If you do not submit both links before the project deadline, you will only be eligible for half points for the project.
+
+I will either give you full credit (or half points if turned in late) or a zero grade with feedback.  If you receive a zero grade, it means you need to take a look at my feedback, fix what was missed, and resubmit the project.  You can resubmit the project after the deadline and still receive full points as long as you initially submitted something before the deadline.  Often times, what is missing is something small in the documentation or demo, and it does not take long to fix.  Once I receive your resubmission, I'll check your work again.
