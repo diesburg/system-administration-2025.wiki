@@ -1,5 +1,5 @@
 ## Project Links:
-* [Project Specification]((../blob/master/P7A_and_P7B_Active_Directory.pdf)
+* [Project Specification](../blob/master/P7A_and_P7B_Active_Directory.pdf)
 * [Project Introduction Video 7A](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=cfb8784f-4017-4f69-82a3-b137012926ea) - Note, this is last year's video.  This link will be replaced with the current year's video once it is formally introduced in class.
 * [Project Introduction Video 7B]
 
