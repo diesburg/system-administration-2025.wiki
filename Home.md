@@ -19,7 +19,7 @@ The following lectures will be given in class, but are also linked here for quic
 * [Installing VMware Tools to make VMs Faster](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=cd6e5669-5f26-4fc9-a019-b27b011e9bd3) - Note: see 2nd half of video
 * [IPv4 Review Lecture](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=1bda0a6a-f095-4e57-a9db-b2760128bce0)
   * [Google Slides](https://docs.google.com/presentation/d/1g9FUr2Uad36jlEghhWOkd3vnK1u7M33Uau5frbMVCyw/edit?usp=sharing)
-* [Putting the Final Documentation Together](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=6b1a59cf-aeb7-4d4c-a4d5-afe70107d7ec)
+* [Putting the Final Documentation Together](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=6b1a59cf-aeb7-4d4c-a4d5-afe70107d7ec) - Note: OPT1 in the video is the DMZ.  Be sure to submit this to the area in eLearning to let me know to check it off.
 * [Example Final Documentation](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=4257832f-6ce2-4ea3-87e3-b1610128b067)
 
 ## Projects
