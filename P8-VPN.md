@@ -5,13 +5,14 @@
 ## Configuration Hints:
 * I highly recommend using pfSense as your VPN server.  It makes the most sense because it is the "edge" device.
 * I recommend going with Wireguard unless you want experience with another solution.
+* Create a separate VPN interface with a subnet of 192.168.3.0/24 in pfsense for incoming connections.  Note: You do not need a new ethernet card to do this.  It should look something like this: [[../blob/master/images/P8_VPN_interface.png|pfsense-VPN]]
 * You'll want to go to System -> Package Manager and list the available packages.  If you get an error, make sure pfsense has a good DNS server for itself under System -> General Setup.  (I add UNI's DNS servers: 10.120.16.10 and 10.120.16.11)  You may also need to reboot pfsense, even if you already have these DNS servers entered.
 * You'll probably want to use a split-tunnel configuration on your host computer.  This means that it uses the VPN for all VPN and DMZ subnet requests, but uses your original IP address/DNS server for any other requests (including regular Internet requests).
 * **Make sure to delete your pre-shared key if you don't use it.**
 
 ## Demo Video
-* Log into pfsense, click on Interfaces, and show me that you've created a new IP pool in the 192.168.3.0/24 subnet range.
-  * Show me that you have created a separate VPN interface with a subnet of 192.168.3.0/24 in pfsense for incoming connections.  Note: You do not need a new ethernet card to do this.  It should look something like this: [[../blob/master/images/P8_VPN_interface.png|pfsense-VPN]]
+* Log into pfsense, click on Interfaces, and show me that you've created a new IP pool in the 192.168.3.0/24 subnet range called VPN.
+
 
 
 ## Turning it in
