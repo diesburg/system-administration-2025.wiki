@@ -11,7 +11,7 @@ Week 7 | Fri: <mark>**P5 External DNS Server (2 points, due by Monday of Week 10
 Week 8 | (work week)
 Spring Break |
 Week 9 | Mon: <mark>**P6 Static HTTPS Webserver (2 points, due by Monday of Week 11)**</mark>
-Week 10 | Mon: <mark>**P7A Active Directory Setup and Authentication (2 points, due by Monday of Week 13)**<br>P7B Active Directory Roaming Profiles (1 point, due by Monday of Week 14)</mark>
+Week 10 | Mon: <mark>**P7A Active Directory Setup and Authentication (2 points, due by Monday of Week 13)**</mark>
 Week 11 | Mon: <mark>**P7B Active Directory Roaming Profiles (1 point, due by Monday of Week 14)**</mark>
 Week 12 | Mon: <mark>**P8 Configure a VPN for Remote Workers (1 point, due by Monday of Week 15)**</mark>
 Week 13 | Mon: <mark>**Putting the Final Documentation Together (due by Friday of Week 15)**</mark>
