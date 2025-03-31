@@ -18,10 +18,8 @@
   * Log in with the first active directory user.  Make sure your login screen shows that the windows 11 workstation is connected to a domain.
   * Log out.
   * Log in with the second active directory user.
-  * Log out.
-  * Log in with local administrator
   * Navigate to Local Users and Groups
-  * Show me that the active directory users are no longer local users (you have deleted them)
+  * Show me that none of the local accounts are enabled.
 
 ## Demo Video for 7B
 * For the purpose of this demonstration, you should have two windows 11 workstations connected to the domain and two active directory users. 
