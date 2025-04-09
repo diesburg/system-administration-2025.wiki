@@ -1,7 +1,7 @@
 ## Project Links:
 * [Project Specification](../blob/master/P7A_and_P7B_Active_Directory.pdf)
 * [Project Introduction Video 7A](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=2a39f98c-206b-46e6-9d80-b2b1011861fd)
-* [Project Introduction Video 7B]
+* [Project Introduction Video 7B](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=914a6518-1f67-4be1-a2e1-b2b80118464d)
 
 ## Configuration Hints:
 * Here is a nice guide on how to add your Workstations to the domain once you've promoted Windows 2022 to an AD server: https://woshub.com/add-computer-to-active-directory-domain/
