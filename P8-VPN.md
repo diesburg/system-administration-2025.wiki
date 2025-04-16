@@ -1,6 +1,6 @@
 ## Project Links:
 * [Project Specification](../blob/master/P8_Configure_a_VPN.pdf)
-* [Project Introduction Video](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=81042172-96a8-49f0-b16a-b155011d00e9) - Note, this is last year's video.  This link will be replaced with this year's video once it is formally introduced in class.
+* [Project Introduction Video](https://uni.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=343ccf36-b822-4942-8dda-b2bf0118fd2f)
 
 ## Configuration Hints:
 * I highly recommend using pfSense as your VPN server.  It makes the most sense because it is the "edge" device.
